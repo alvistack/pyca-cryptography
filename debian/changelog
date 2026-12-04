@@ -1,0 +1,5 @@
+python-cryptography (100:51.0.1-1) UNRELEASED; urgency=medium
+
+  * https://github.com/pyca/cryptography/releases/tag/51.0.1
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Fri, 04 Dec 2026 15:36:06 +0800
